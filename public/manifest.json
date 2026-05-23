@@ -1,0 +1,26 @@
+{
+  "short_name": "Workday Pro",
+  "name": "Workday Pro – Gestão de Trabalho",
+  "description": "Controlo de ponto, tarefas diárias, cronómetro e relatórios semanais",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#09090E",
+  "background_color": "#09090E",
+  "lang": "pt-PT",
+  "categories": ["productivity", "utilities"]
+}
